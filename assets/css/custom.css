@@ -1,52 +1,259 @@
+/*-----------------------------------------------------9LAB 2 UZD.--------------------------------*/
 :root {
   --default-font: 'Courier New', Courier, monospace;
   --heading-font: 'Courier New', Courier, monospace;
   --nav-font: 'Courier New', Courier, monospace;
 }
-
 body, h1, h2, h3, h4, h5, h6, p, li {
   font-family: 'Courier New', Courier, monospace;
 }
-
 /*Antraštės */
 h1 {
   font-size: 40px;
   font-weight: bold;
   text-transform: uppercase;
 }
-
 h2 {
   font-size: 32px;
   font-weight: bold;
   color: var(--accent-color);
 }
-
 h3 {
   font-size: 26px;
   font-weight: bold;
 }
-
 h4 {
-  font-size: 22px;
-  font-style: italic;
-  color: var(--accent-color);
+  font-size: 15px;
+  font-weight: normal;
 }
-
 h5 {
   font-size: 18px;
   font-weight: bold;
 }
-
 h6 {
   font-size: 16px;
   text-transform: uppercase;
   letter-spacing: 2px;
 }
-
 /*Pastraipos */
 p {
-  font-size: 16px;
+  font-size: 18px;
+  font-weight: bold;
   line-height: 1.8;
   letter-spacing: 0.5px;
 }
+li {
+  font-size: 15px;
+}
+.services .service-item {
+  text-align: left !important;
+}
+.services .service-item h4 {
+  margin-top: 35px !important;
+}
+.services .service-item ul,
+.services .service-item ol {
+  margin-left: 0 !important;
+}
+.services .service-item ol ul {
+  margin: 8px 0 0 40px !important;
+}
+/*-------------------------------------9LAB 3 UZD.--------------------------------------------*/
+button {
+  background-color: black !important;
+  color: white !important;
+  border: 2px solid green !important;
+}
+/* Užvedus pelę */
+button:hover {
+  background-color: green !important;
+}
+/* Paspaudus */
+button:active {
+  background-color: rgb(0, 68, 0) !important;
+}
 
+/*Pgr puslapio soc. tinlklų ikonos*/
+.social-links a,
+.scroll-top {
+  background-color: black !important;
+  color: white !important;
+  border: 2px solid green !important;
+  border-radius: 50% !important;
+}
+.social-links a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 40px !important;
+  height: 40px !important;
+  padding: 0 !important;
+  margin: 0 8px 0 0 !important;
+  line-height: 1 !important;
+}
+
+.social-links a i,
+.scroll-top i {
+  color: white !important;
+  margin: 0 !important;
+  line-height: 1 !important;
+}
+.social-links a i {
+  font-size: 20px !important;
+}
+.social-links a:hover,
+.scroll-top:hover {
+  background-color: green !important;
+}
+.social-links a:active,
+.scroll-top:active {
+  background-color: rgb(0, 68, 0) !important;
+}
+
+a {
+  color: rgb(255, 255, 255) !important;
+  text-decoration: underline;
+}
+a:hover {
+  color: rgb(12, 173, 9) !important;
+  text-decoration: none;
+}
+
+/*----------------------------------------9LAB 4 UZD.----------------------------------*/
+.about,
+.skills,
+.resume,
+.portfolio {
+  padding-top: 100px !important;
+  padding-bottom: 100px !important;
+}
+.about .container,
+.skills .container,
+.resume .container,
+.portfolio .container {
+  padding-left: 30px !important;
+  padding-right: 30px !important;
+}
+.about .content h2 {
+  margin-bottom: 25px !important;
+}
+.about .content ul li {
+  padding-bottom: 15px !important;
+}
+.resume .resume-title {
+  margin-top: 20px !important;
+  margin-bottom: 25px !important;
+}
+.resume .resume-item {
+  margin-bottom: 40px !important;
+  padding-left: 35px !important;
+}
+.portfolio .portfolio-filters {
+  margin-bottom: 50px !important;
+}
+.portfolio .portfolio-filters li {
+  margin: 0 10px !important;
+  padding: 8px 20px !important;
+}
+.portfolio .portfolio-item {
+  margin-bottom: 30px !important;
+}
+
+.about img,
+.skills .progress,
+.resume .resume-item,
+.services .service-item,
+.portfolio .portfolio-content,
+.contact .info-item,
+.contact .form-control {
+  border: 2px solid green !important;
+  border-radius: 15px !important;
+  box-shadow: 0 4px 10px rgba(0, 255, 0, 0.3) !important;
+}
+.skills .progress {
+  padding: 15px !important;
+  margin-bottom: 20px !important;
+}
+
+/*------------------------------------------------------9LAB 5 UZD.------------------------------------*/
+.page-title .heading {
+  background: linear-gradient(black, #0a2a0a) !important;
+  border-bottom: 4px solid rgb(5, 98, 5) !important;
+  box-shadow: 0 4px 15px rgba(0, 255, 0, 0.3) !important;
+  padding: 120px 0 60px 0 !important;
+}
+
+.footer {
+  background: linear-gradient(#0a2a0a, #000000) !important;
+  border-top: 4px solid rgb(3, 95, 3) !important;
+  box-shadow: 0 -4px 15px rgb(1, 70, 1) !important;
+  padding: 60px 0 !important;
+}
+
+/*------------------------------------------------------9LAB PAPILDOMA UZD.------------------------------------*/
+.services .service-item ul {
+  list-style: none !important;
+  padding-left: 0 !important;
+}
+
+.services .service-item ul > li::before {
+  content: "𖦹";
+  color: green;
+}
+/* Numeruotas sąrašas: skaitiklis */
+.services .service-item ol {
+  list-style: none !important;
+  padding-left: 0 !important;
+  counter-reset: etapas;
+}
+.services .service-item ol > li {
+  counter-increment: etapas;
+}
+.services .service-item ol > li::before {
+  content: counter(etapas);
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+  line-height: 24px;
+  text-align: center;
+  color: white;
+  background-color: green;
+  border-radius: 50%;
+}
+/* Įdėtinis sąrašas */
+.services .service-item ol ul {
+  margin-left: 30px !important;
+  font-size: 0.9rem;
+  color: gray;
+}
+.services .service-item ol ul > li::before {
+  content: "–";
+  color: gray;
+}
+/*Lentele*/
+.table thead th {
+  background-color: rgb(3, 82, 3) !important;
+  color: white !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.table tbody tr:nth-child(odd) td {
+  background-color: #111 !important;
+  color: white !important;
+  box-shadow: none !important;
+}
+.table tbody tr:nth-child(even) td {
+  background-color: #1f3d1f !important;
+  color: white !important;
+  box-shadow: none !important;
+}
+.table tbody tr:hover td {
+  background-color: rgb(3, 82, 3) !important;
+}
+.table th,
+.table td {
+  padding: 15px !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+}
