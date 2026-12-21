@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="lt">
 
 <head>
   <meta charset="utf-8">
@@ -27,6 +27,13 @@
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
   <link href="assets/css/custom.css" rel="stylesheet">
+
+  <!-- Paslaugų kortelės nekeičia spalvos užvedus pelę -->
+  <style>
+    .services .service-item {
+      pointer-events: none;
+    }
+  </style>
 
   <!-- =======================================================
   * Template Name: Personal
@@ -94,7 +101,7 @@
         <div class="row gy-4">
 
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="service-item  position-relative">
+            <div class="service-item position-relative">
               <div class="icon">
                 <i class="bi bi-activity"></i>
               </div>
@@ -102,20 +109,29 @@
                 <h3>Renginių fotografija</h3>
               </a>
               <p>Pasirinkto renginio fotografavimas ir nuotraukų retušavimas</p>
-              <p>10eur./1h.</p>
+              <p>10 eur./1 val.</p>
+
               <h4>Naudojami įrankiai/ technologijos šiai paslaugai: </h4>
+              <!-- Nenumeruotas sąrašas -->
+              <ul>
+                <li>Apšvietimas/ "flash'as"</li>
+                <li>Lightroom programa</li>
+                <li>Šviesus objektyvas</li>
+              </ul>
+
+              <h4>Paslaugos atlikimo etapai</h4>
+              <!-- Numeruotas sąrašas su įdėtiniu sąrašu -->
               <ol>
-                 <li>Apšvietimas/ "flash'as" </li>
-                 <li>Lightroom programa</li>
-                 <li>Šviesus objektyvas</li>
-                    <h4>Paslaugos atlikimo etapai </h4>
-                          <ol>
-                              <li>Renginio erdvės apžiūra </li>
-                              <li>Renginio fotografavimas profesionalia įranga</li>
-                              <li>Nuotraukų retušavimas</li>
-                          </ol>
+                <li>Renginio erdvės apžiūra</li>
+                <li>Renginio fotografavimas profesionalia įranga</li>
+                <li>Nuotraukų retušavimas
+                  <!-- Įdėtinis sąrašas -->
+                  <ul>
+                    <li>Spalvų korekcija</li>
+                    <li>Šviesumo ir kontrasto koregavimas</li>
+                  </ul>
+                </li>
               </ol>
-              
             </div>
           </div><!-- End Service Item -->
 
@@ -127,14 +143,14 @@
               <a href="" class="stretched-link">
                 <h3>Fotosesija</h3>
               </a>
-              <p>Fotosesija pasirinktoj vietoj ir nuotraukų retušavimas</p>
-              <p>10eur./1h.</p>
+              <p>Fotosesija pasirinktoje vietoje ir nuotraukų retušavimas</p>
+              <p>10 eur./1 val.</p>
               <h4>Naudojami įrankiai/ technologijos šiai paslaugai: </h4>
-              <ol>
-                 <li>Apšvietimas/ "flash'as" </li>
-                 <li>Photoshop programa</li>
-                 <li>Fotoaparato stovas</li>
-              </ol>
+              <ul>
+                <li>Apšvietimas/ "flash'as"</li>
+                <li>Photoshop programa</li>
+                <li>Fotoaparato stovas</li>
+              </ul>
             </div>
           </div><!-- End Service Item -->
 
@@ -146,55 +162,83 @@
               <a href="" class="stretched-link">
                 <h3>Albumo viršelio kūrimas</h3>
               </a>
-               <p>Muzikos albumo viršelio kūrimas</p>
-              <p>15eur.</p>
+              <p>Muzikos albumo viršelio kūrimas</p>
+              <p>15 eur.</p>
               <h4>Naudojami įrankiai/ technologijos šiai paslaugai: </h4>
-              <ol>
-                 <li>Procreate programa</li>
-                 <li>Photoshopprograma</li>
-                 <li>Studija</li>
-              </ol>
+              <ul>
+                <li>Procreate programa</li>
+                <li>Photoshop programa</li>
+                <li>Studija</li>
+              </ul>
             </div>
           </div><!-- End Service Item -->
 
+        </div><!-- End row -->
 
-        </div>
+        <!-- Paslaugų lentelė (4 eilutės x 3 stulpeliai) -->
+        <div class="table-responsive mt-5" data-aos="fade-up">
+          <table class="table table-bordered table-striped">
+            <thead>
+              <tr>
+                <th>Paslaugos pavadinimas</th>
+                <th>Aprašymas</th>
+                <th>Kaina</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Renginių fotografija</td>
+                <td>Pasirinkto renginio fotografavimas ir nuotraukų retušavimas</td>
+                <td>10 Eur./1 val.</td>
+              </tr>
+              <tr>
+                <td>Fotosesija</td>
+                <td>Fotosesija pasirinktoje vietoje ir nuotraukų retušavimas</td>
+                <td>10 Eur./1 val.</td>
+              </tr>
+              <tr>
+                <td>Albumo viršelio kūrimas</td>
+                <td>Muzikos albumo viršelio kūrimas</td>
+                <td>15 Eur.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div><!-- End Table -->
 
-      </div>
+      </div><!-- End container -->
 
     </section><!-- /Services Section -->
 
+    <!-- Media Section -->
+    <section id="medija" class="section">
+      <div class="container">
+        <h2>Medijos įrašai</h2>
+
+        <figure>
+          <video controls width="640" height="360" poster="assets/img/nuotrauka_foto.jpg">
+            <source src="assets/img/video.mp4" type="video/mp4">
+          </video>
+        </figure>
+
+        <figure>
+          <iframe width="640" height="360"
+                  src="https://www.youtube.com/embed/BoUVIhtqjAw"
+                  title="YouTube vaizdo įrašas"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen>
+          </iframe>
+        </figure>
+
+        <figure>
+          <audio controls>
+            <source src="assets/img/audio.mp3" type="audio/mpeg">
+          </audio>
+        </figure>
+      </div>
+    </section><!-- /Media Section -->
+
   </main>
-  <section id="medija">
-      <h2>Medijos įrašai</h2>
-
-      <figure>
-        <video controls width="640" height="360" poster="assets/img/nuotrauka_foto.jpg">
-          <source src="assets/img/video.mp4" type="video/mp4">
-        </video>
-      </figure>
-
-      <figure>
-        <iframe width="640" height="360"
-                src="https://www.youtube.com/embed/BoUVIhtqjAw"
-                title="YouTube vaizdo įrašas"
-                frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-        </iframe>
-      </figure>
-
-      <figure>
-        <audio controls>
-          <source src="assets/img/audio.mp3" type="audio/mpeg">
-        </audio>
-      </figure>
-    </section>
-
-  </section>
-
-</body>
-</html>
 
   <footer id="footer" class="footer dark-background">
     <div class="container">
