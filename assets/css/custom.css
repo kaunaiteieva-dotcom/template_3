@@ -63,6 +63,8 @@ button {
   background-color: black !important;
   color: white !important;
   border: 2px solid green !important;
+  border-radius: 50px !important;
+  padding: 10px 30px !important;
 }
 /* Užvedus pelę */
 button:hover {
@@ -371,3 +373,11 @@ a:hover {
 .contact form label { display: block; margin-bottom: 5px; }
 .contact form .form-control { background: black; color: white; }
 .contact form output { display: block; text-align: center; }
+
+button:disabled {
+  opacity: 0.4;
+}
+
+.neteisingas { border: 2px solid red !important; }
+.klaida { color: red; font-size: 14px; }
+button:disabled { opacity: 0.4; }

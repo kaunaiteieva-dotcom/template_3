@@ -141,26 +141,28 @@
 
         </div>
 
-        <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="600">
-          <form method="post" class="mt-5">
-  <div class="row gy-3">
-    <div class="col-md-6"><label>Vardas *</label><input type="text" name="vardas" class="form-control" required></div>
-    <div class="col-md-6"><label>Pavardė *</label><input type="text" name="pavarde" class="form-control" required></div>
-    <div class="col-md-6"><label>El. paštas *</label><input type="email" name="pastas" class="form-control" required></div>
-    <div class="col-md-6"><label>Telefono numeris *</label><input type="tel" name="telefonas" class="form-control" required></div>
-    <div class="col-12"><label>Adresas *</label><input type="text" name="adresas" class="form-control" required></div>
+                  <form method="post" class="mt-5">
+          <div class="row gy-3">
+            <div class="col-md-6"><label>Vardas *</label><input type="text" name="vardas" class="form-control" required></div>
+            <div class="col-md-6"><label>Pavardė *</label><input type="text" name="pavarde" class="form-control" required></div>
+            <div class="col-md-6"><label>El. paštas *</label><input type="email" name="pastas" class="form-control" required></div>
+            <div class="col-md-6"><label>Telefono numeris *</label><input type="tel" name="telefonas" class="form-control" placeholder="+370 6xx xxxxx" required></div>
+            <div class="col-12"><label>Adresas *</label><input type="text" name="adresas" class="form-control" required></div>
 
-    <h4>Vertinimo klausimai (1-10):</h4>
-    <div class="col-md-4"><label>Dizainas?</label><input type="range" name="q1" min="1" max="10" value="5" class="form-range"><output>5</output></div>
-    <div class="col-md-4"><label>Aiškumas?</label><input type="range" name="q2" min="1" max="10" value="5" class="form-range"><output>5</output></div>
-    <div class="col-md-4"><label>Bendras įspūdis?</label><input type="range" name="q3" min="1" max="10" value="5" class="form-range"><output>5</output></div>
+            <h4>Vertinimo klausimai (1-10):</h4>
+            <div class="col-md-4"><label>Dizainas?</label><input type="range" name="q1" min="1" max="10" value="5" class="form-range"><output>5</output></div>
+            <div class="col-md-4"><label>Aiškumas?</label><input type="range" name="q2" min="1" max="10" value="5" class="form-range"><output>5</output></div>
+            <div class="col-md-4"><label>Bendras įspūdis?</label><input type="range" name="q3" min="1" max="10" value="5" class="form-range"><output>5</output></div>
 
-    <div class="col-12 text-center"><button type="submit">Siųsti</button></div>
+            <div class="col-12 text-center">
+              <button type="submit">Siųsti</button>
+              <button type="button" id="isvalyti">Išvalyti</button>
+            </div>
+          </div>
+        </form>
+        <div id="rezultatas" class="mt-4"></div>
+
   </div>
-</form>
-        </form><!-- End Contact Form -->
-
-      </div>
 
     </section><!-- /Contact Section -->
 
