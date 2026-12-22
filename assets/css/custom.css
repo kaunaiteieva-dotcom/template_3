@@ -381,3 +381,20 @@ button:disabled {
 .neteisingas { border: 2px solid red !important; }
 .klaida { color: red; font-size: 14px; }
 button:disabled { opacity: 0.4; }
+
+/*12 lab*/
+.profilis { display: flex; gap: 20px; align-items: center; margin-bottom: 30px; }
+.profilis img { width: 110px; }
+.juosta { width: 300px; max-width: 100%; height: 18px; border: 2px solid green; border-radius: 10px; }
+#juostosVidus { height: 100%; width: 0; background: green; border-radius: 8px; transition: width 0.5s; }
+
+#kanban { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.stulpelis { border: 2px solid green; border-radius: 15px; padding: 15px; }
+.kortele { border: 1px solid green; border-radius: 10px; padding: 10px; margin-bottom: 10px; display: flex; flex-direction: column; gap: 5px; }
+.kortele select { background: black; color: white; border: 1px solid green; }
+
+#pasiekimai { display: flex; gap: 15px; flex-wrap: wrap; }
+.pasiekimas { border: 2px solid gray; border-radius: 10px; padding: 10px 15px; opacity: 0.4; filter: grayscale(1); }
+.pasiekimas.atrakintas { border-color: green; opacity: 1; filter: none; box-shadow: 0 0 10px green; }
+
+@media (max-width: 768px) { #kanban { grid-template-columns: 1fr; } }
