@@ -367,3 +367,7 @@ a:hover {
   line-height: 1;
   animation: sukimasis 6s linear infinite;
 }
+
+.contact form label { display: block; margin-bottom: 5px; }
+.contact form .form-control { background: black; color: white; }
+.contact form output { display: block; text-align: center; }
